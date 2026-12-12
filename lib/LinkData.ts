@@ -95,7 +95,7 @@ export const projectLinks = [
       "Tailwindcss",
     ],
     repositoryUrl: "https://github.com/geodevcodes",
-    projectUrl: "https://expo.dev/artifacts/eas/bQnJH14ohyBQTg7VdPdE6T.apk",
+    projectUrl: "https://www.avwings.com/",
     category: ["TypeScript", "ReactNative", "Expo", "ReactJs", "ReactNative"],
     projectFeatures: [
       "🌐 React Native (Expo)",
@@ -184,9 +184,9 @@ export const projectLinks = [
     imageUrl: "/athaqofiy.png",
     videoUrl: "",
     imageUrls: ["/athaqofiy.png", "/athaqofiy.png"],
-    projectTitle: "Athaqofiy",
+    projectTitle: "Ar-Rashad",
     subTitle:
-      "🚀 Athaqofiy is a digital learning management system designed for Muslim kids and adults to learn Arabic and Islamic studies, providing structured, accessible, and faith-centered educational content.",
+      "🚀 Ar-Rashad is a digital learning management system designed for Muslim kids and adults to learn Arabic and Islamic studies, providing structured, accessible, and faith-centered educational content.",
     stack: [
       "TypeScript",
       "React-Native",
@@ -200,7 +200,7 @@ export const projectLinks = [
       "Unit Testing",
     ],
     repositoryUrl: "https://github.com/geodevcodes",
-    projectUrl: "https://expo.dev/artifacts/eas/wTaEiYZHWYx5EFYcvMhBrz.apk",
+    projectUrl: "https://www.ar-rashad.app/",
     category: ["TypeScript", "NextJs", "Web App", "PWA", "ReactJs"],
     projectFeatures: [
       "🌐 React-Native (Expo)",
