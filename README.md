@@ -19,8 +19,8 @@ Experienced Software Developer with 5+ years of expertise in building intuitive,
 
 - [Avwings (Mobile App)](https://expo.dev/artifacts/eas/eYqhuWyLy4LTk2nZ3HGhuQ.apk) : Airline management system for flight operations, bookings, and passenger management.
 - [Geomatic Connect](https://www.geomaticconnect.work/) : SaaS job portal connecting Geomatics students with internship and SIWES opportunities.
-- [Incite360](https://geodevcodes.vercel.app/en/projects/ai-powered-incite360) : AI-powered survey platform for collecting and analyzing customer feedback in real time.
 - [Ar-Rashad LMS (Mobile App)](https://www.ar-rashad.app/) : Learning app for Muslim kids and adults to study Arabic and Islamic studies.
+- [Incite360](https://geodevcodes.vercel.app/en/projects/ai-powered-incite360) : AI-powered survey platform for collecting and analyzing customer feedback in real time.
 - [Alive Home](https://www.alivehome.co/) : AI-driven real estate platform for verified listings, fair valuations, and smart home matching.
 
 ---
