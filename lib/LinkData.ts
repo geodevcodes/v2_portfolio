@@ -184,9 +184,9 @@ export const projectLinks = [
     imageUrl: "/athaqofiy.png",
     videoUrl: "",
     imageUrls: ["/athaqofiy.png", "/athaqofiy.png"],
-    projectTitle: "Ar-Rashad",
+    projectTitle: "Ar-Rashad Academy",
     subTitle:
-      "🚀 Ar-Rashad is a digital learning management system designed for Muslim kids and adults to learn Arabic and Islamic studies, providing structured, accessible, and faith-centered educational content.",
+      "🚀 Ar-Rashad Academy is a digital learning management system designed for Muslim kids and adults to learn Arabic and Islamic studies, providing structured, accessible, and faith-centered educational content.",
     stack: [
       "TypeScript",
       "React-Native",
