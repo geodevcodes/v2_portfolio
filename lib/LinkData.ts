@@ -422,7 +422,7 @@ export const projectLinks = [
       "Unit Testing",
     ],
     repositoryUrl: "https://github.com/geodevcodes",
-    projectUrl: "https://afren-ai-frontend.vercel.app/",
+    projectUrl: "https://afren.ai/",
     category: ["TypeScript", "NextJs", "AI", "Web App"],
     projectFeatures: [
       "🌐 Next.js App Router",
